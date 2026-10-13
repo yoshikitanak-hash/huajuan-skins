@@ -1,6 +1,6 @@
 # 画卷 Huajuan
 
-七套艺术主题（另有六套英文版），让 Codex 桌面版的工作区变成一幅画。需要配合 [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin) 使用：下载主题包，在 Dream Skin 里导入，一键换肤。
+六套艺术主题（另有六套英文版），让 Codex 桌面版的工作区变成一幅画。需要配合 [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin) 使用：下载主题包，在 Dream Skin 里导入，一键换肤。
 
 [English](#english)
 
@@ -136,7 +136,7 @@ v1.1 also adds the English variants **Star Folio** (`folio-en`) and **Celestial*
 
 ## English
 
-**Huajuan (画卷, "painted scroll")**: seven art themes for the Codex desktop app, for use with [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin). This is an unofficial community project, not affiliated with or endorsed by OpenAI.
+**Huajuan (画卷, "painted scroll")**: six art themes for the Codex desktop app, for use with [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin). This is an unofficial community project, not affiliated with or endorsed by OpenAI.
 
 English editions (same art and styling, English name and home-page line):
 
