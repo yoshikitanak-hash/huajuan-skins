@@ -14,6 +14,8 @@ VARIANTS = {
     "mistlake": ("Mist Lake Letter", "The mist lingers. A letter has come."),
     "night": ("Night Voyage", "The lamp is still on. Thoughts drift ashore."),
     "grove": ("Grove", "Wind through the trees. Thoughts grow clear."),
+    "folio": ("Star Folio", "The page lies open, waiting for a thought to land."),
+    "celestial": ("Celestial", "The stars keep turning. A thought finds its orbit."),
 }
 
 for base, (name, tagline) in VARIANTS.items():

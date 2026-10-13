@@ -1,0 +1,18 @@
+/* 纸墨（中英文）铺满整窗的补充规则，2026-10-06 CC。与 paper-compat.css 分开存放，不改那份已验收的字体规则。
+   背景改为 16:9 后，上游沉浸式布局让画面铺满整窗；首页顶栏若保留半透明米色带，会把远山朱日切成一张贴片。
+   这里只在首页把顶栏和顶部渐隐层设为透明；对话页顶栏保持原样，标题压在画面上不好读。 */
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"][data-dream-local-route="home"]
+    header:is(.app-header-tint, [data-app-shell-header-edge-scroll], [class*="_Header_"]) {
+    background: transparent !important;
+    border-bottom: 0 !important;
+    border-bottom-color: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"][data-dream-local-route="home"]
+    :is(.app-shell-main-content-top-fade, [data-app-shell-main-content-top-fade]:not(:has(*)), [class*="_MainContentTopFade_"]) {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}

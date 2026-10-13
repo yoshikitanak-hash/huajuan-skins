@@ -1,6 +1,6 @@
 # 画卷 Huajuan
 
-七套艺术主题（另有四套英文版），让 Codex 桌面版的工作区变成一幅画。需要配合 [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin) 使用：下载主题包，在 Dream Skin 里导入，一键换肤。
+七套艺术主题（另有六套英文版），让 Codex 桌面版的工作区变成一幅画。需要配合 [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin) 使用：下载主题包，在 Dream Skin 里导入，一键换肤。
 
 [English](#english)
 
@@ -27,6 +27,8 @@
 | <img src="previews/night-en.jpg" width="240"> | **Night Voyage** | The lamp is still on. Thoughts drift ashore. |
 | <img src="previews/grove-en.jpg" width="240"> | **Grove** | Wind through the trees. Thoughts grow clear. |
 | <img src="previews/paper-en.jpg" width="240"> | **Paper & Ink** | The ink is ready. Begin here. |
+| <img src="previews/folio.jpg" width="240"> | **Star Folio** | The page lies open, waiting for a thought to land. |
+| <img src="previews/celestial.jpg" width="240"> | **Celestial** | The stars keep turning. A thought finds its orbit. |
 
 表中预览图是用真实背景和配色画的示意，界面细节以实际效果为准。
 
@@ -42,6 +44,48 @@ Windows 上的 Codex 桌面版，界面语言为繁体中文。截图里首页�
 | 星笺 | <img src="previews/real/folio-home.jpg" width="400"> | <img src="previews/real/folio-chat.jpg" width="400"> |
 | 天体 | <img src="previews/real/celestial-home.jpg" width="400"> | <img src="previews/real/celestial-chat.jpg" width="400"> |
 | 纸墨 | <img src="previews/real/paper-home.jpg" width="400"><br><sub>首页的楷体标题来自作者本机的增强样式，默认显示系统字体</sub> | <img src="previews/real/paper-chat.jpg" width="400"> |
+
+## v1.1 更新 · What's new in v1.1
+
+**中文**
+
+v1.1 新增可选的兼容层（`compat/`），面向 **Dream Skin 1.5.19**，修复：
+
+- 侧栏与正文在画面上的可读性；
+- 繁杂背景上的标题加了底衬，看得清；
+- 纸墨、天体、星笺中语音按钮改为白色图标；
+- 星笺顶栏的接缝；
+- 青林的标题样式。
+
+另新增英文版 **Star Folio**（`folio-en`）与 **Celestial**（`celestial-en`）。主题包本身（`theme.css`）未改动，不装兼容层也能照常使用。
+
+**安装兼容层**（需要 Node.js；Windows，默认引擎位置 `%LOCALAPPDATA%\CodexDreamSkin\engine`）：
+
+```
+git clone https://github.com/yoshikitanak-hash/huajuan-skins
+cd huajuan-skins
+node compat/install/install-compat.cjs
+```
+
+脚本会先把原始 `injector.mjs` 备份到引擎目录下的 `huajuan-compat-backup/`，再复制兼容 CSS 并修补注入脚本；可以重复运行。引擎不在默认位置时加 `--engine <目录>`。**装完后请在 Dream Skin 托盘菜单里重新应用一次主题。**
+
+**还原**：`node compat/install/install-compat.cjs --uninstall`，会恢复原始注入脚本并移除新增文件，然后重新应用主题即可。Dream Skin 升级后请先还原，再按新版本重新安装。
+
+**English**
+
+v1.1 adds an optional compat layer (`compat/`) for **Dream Skin 1.5.19**. It fixes:
+
+- sidebar and body text readability on top of the artwork;
+- heading pads so headings stay legible on busy backgrounds;
+- a white voice icon in Paper & Ink, Celestial and Star Folio;
+- the top-bar seam in Star Folio;
+- Grove heading styling.
+
+v1.1 also adds the English variants **Star Folio** (`folio-en`) and **Celestial** (`celestial-en`). The theme packages themselves (`theme.css`) are unchanged and still work without the compat layer.
+
+**Install the compat layer** (requires Node.js; Windows, default engine at `%LOCALAPPDATA%\CodexDreamSkin\engine`): clone the repo and run `node compat/install/install-compat.cjs`. It backs up the original `injector.mjs` to `huajuan-compat-backup/` in the engine folder first, then copies the compat CSS and patches the injector. It is safe to run again. Use `--engine <dir>` for a non-default location. **Re-apply your theme from the Dream Skin tray menu afterwards.**
+
+**Revert**: run `node compat/install/install-compat.cjs --uninstall` to restore the original injector and remove the added files, then re-apply your theme. Revert before you upgrade Dream Skin.
 
 ## 安装
 

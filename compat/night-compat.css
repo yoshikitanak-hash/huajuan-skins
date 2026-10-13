@@ -1,0 +1,182 @@
+/* Compatibility for codex-shell-night only; fonts remain native. */
+@layer dreamskin-accessibility {
+  /* Native syntax highlighting italicizes comments, including Chinese glyphs.
+     Preserve native syntax colors and change only comment typography. */
+  html[data-dream-skin="active"] [data-markdown-copy="code-block"] :is(.hljs-comment, .token.comment) {
+    font-style: normal !important;
+  }
+  html[data-dream-skin="active"] {
+    --codex-base-accent: #f5bd62 !important;
+    --app-color-icon-accent: #f5bd62 !important;
+    --app-color-accent-blue: #f5bd62 !important;
+    --app-color-background-accent: #f5bd62 !important;
+    --app-color-border-focus: #f5bd62 !important;
+    --color-ring-primary-ghost: #f5bd62 !important;
+    --color-ring-primary-soft: #f5bd62 !important;
+    --color-background-primary-solid: #f5bd62 !important;
+    --color-text-primary-solid: #1b1306 !important;
+    --color-text-composer-primary: #e6e9f4 !important;
+    --color-background-composer-primary: #f5bd62 !important;
+    --color-token-main-surface-primary: #070a1f !important;
+    --app-color-background-surface: #0f1527 !important;
+    --app-color-background-surface-under: #060919 !important;
+    --color-background-primary-soft-alpha: #0f1527 !important;
+    --color-token-bg-primary: #060919 !important;
+    --color-token-input-border: rgb(230 233 244 / .18) !important;
+    --color-token-border-default: rgb(230 233 244 / .12) !important;
+    --color-border-primary-outline: rgb(230 233 244 / .18) !important;
+    --color-border-secondary-outline: rgb(230 233 244 / .18) !important;
+    --color-border-strong: rgb(230 233 244 / .22) !important;
+    --app-color-border: rgb(230 233 244 / .12) !important;
+    --app-color-text-foreground-primary: #e6e9f4 !important;
+    --app-color-text-foreground-secondary: #949db6 !important;
+    --app-color-text-foreground-tertiary: #949db6 !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="message"],
+  html[data-dream-skin="active"] .thread-scroll-container [data-response-annotation-conversation][data-response-annotation-target] {
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+  html[data-dream-skin="active"] .thread-scroll-container [data-local-conversation-item-target-ids] {
+    border-color: rgb(230 233 244 / .12) !important;
+    background: rgba(8, 11, 32, .86) !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="composer"] {
+    border: 1px solid rgb(230 233 244 / .18) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 2px 10px rgb(230 233 244 / .025) !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="composer"]
+    :is(button[type="submit"], button[class~="bg-primary-solid"], button[aria-label*="发送"], button[aria-label="停止"], button[aria-label*="语音"], button[aria-label*="对话"], button[aria-label*="send" i], button[aria-label*="stop" i], button[aria-label*="voice" i]) {
+    background: #f5bd62 !important;
+    color: #1b1306 !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="composer"]
+    :is(button[type="submit"], button[class~="bg-primary-solid"], button[aria-label*="发送"], button[aria-label="停止"], button[aria-label*="语音"], button[aria-label*="对话"], button[aria-label*="send" i], button[aria-label*="stop" i], button[aria-label*="voice" i]) * {
+    color: #1b1306 !important;
+  }
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"]::before {
+    display: none !important;
+    content: none !important;
+  }
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"] button {
+    font: inherit !important;
+    padding: 0 3px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"] button::before {
+    content: none !important;
+  }
+  html[data-dream-skin="active"] [class~="group/settings"] {
+    background: transparent !important;
+    --color-surface: #0f1527;
+  }
+  /* Paint the page, not the narrow form group. Keep the wallpaper faint across
+     the entire settings surface so its sun cannot be cut by a form rectangle. */
+  html[data-dream-skin="active"]:has([class~="group/settings"]) body {
+    background-color: #070a1f !important;
+    background-image: none !important;
+  }
+  html[data-dream-skin="active"] main:is(.main-surface, [data-app-shell-main-surface], [class*="_MainContentSurface_"]):has([class~="group/settings"]) {
+    background-color: #070a1f !important;
+  }
+  html[data-dream-skin="active"] main:is(.main-surface, [data-app-shell-main-surface], [class*="_MainContentSurface_"]):has([class~="group/settings"])::before {
+    opacity: .08 !important;
+  }
+}
+
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"]::after {
+    font-size: 18px !important;
+    letter-spacing: 0 !important;
+    color: #adb5ca !important;
+    text-shadow: none !important;
+  }
+}
+
+/* The scenic home needs no opaque empty toolbar strip. Keep its controls. */
+@layer dreamskin-accessibility {
+  /* Use the native header selector too: routes can lose their part marker. */
+  html[data-dream-skin="active"] header:is(.app-header-tint, [data-app-shell-header-edge-scroll], [class*="_Header_"]) {
+    background: rgba(8, 11, 32, .86) !important;
+    border-bottom: 0 !important;
+    backdrop-filter: none !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"][data-dream-local-route="home"]
+    header:is(.app-header-tint, [data-app-shell-header-edge-scroll], [class*="_Header_"]) {
+    background: transparent !important;
+    border-bottom: 0 !important;
+    border-bottom-color: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"][data-dream-local-route="home"]
+    :is(.app-shell-main-content-top-fade, [data-app-shell-main-content-top-fade]:not(:has(*)), [class*="_MainContentTopFade_"]) {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] :is([data-ds-part="composer"], .composer-surface-chrome, [class*="_ComposerLayoutRoot_"], [data-composer-surface-variant][data-composer-radius-variant], [data-composer-home-utility-bar-position="above"]) {
+    background: rgba(17, 23, 42, .96) !important;
+    backdrop-filter: none !important;
+  }
+}
+
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"], html[data-dream-skin="active"] body {
+    color-scheme: dark !important;
+    --app-color-background-control: rgba(17, 23, 42, .96) !important;
+    --app-color-background-elevated-primary: #141b33 !important;
+    --app-color-background-elevated-primary-opaque: #141b33 !important;
+    --app-color-background-elevated-secondary: rgba(15, 21, 39, .96) !important;
+    --app-color-background-elevated-secondary-opaque: #0f1527 !important;
+    --app-color-background-editor-opaque: #0c1222 !important;
+    --app-color-background-application-menu: #0f1527 !important;
+    --app-color-foreground-application-menu: #e6e9f4 !important;
+    --app-color-background-recovery: #0f1527 !important;
+    --app-color-background-shell: rgba(6, 9, 25, .58) !important;
+    --app-color-background-accent-hover: rgba(245, 189, 98, .16) !important;
+    --app-color-background-accent-active: rgba(245, 189, 98, .24) !important;
+    --app-color-background-button-primary: #e6e9f4 !important;
+    --app-color-background-button-primary-hover: rgba(230, 233, 244, .13) !important;
+    --app-color-background-button-primary-active: rgba(230, 233, 244, .25) !important;
+    --app-color-background-button-primary-inactive: rgba(230, 233, 244, .36) !important;
+    --app-color-text-button-primary: #070a1f !important;
+    --app-color-background-button-secondary: rgba(230, 233, 244, .08) !important;
+    --app-color-background-button-secondary-hover: rgba(230, 233, 244, .12) !important;
+    --app-color-background-button-secondary-active: rgba(230, 233, 244, .16) !important;
+    --app-color-background-button-secondary-inactive: rgba(230, 233, 244, .04) !important;
+    --app-color-text-button-secondary: #e6e9f4 !important;
+    --app-color-background-button-tertiary: rgba(230, 233, 244, 0) !important;
+    --app-color-background-button-tertiary-hover: rgba(230, 233, 244, .13) !important;
+    --app-color-background-button-tertiary-active: rgba(230, 233, 244, .22) !important;
+    --app-color-text-button-tertiary: rgba(230, 233, 244, .65) !important;
+    --app-color-text-foreground: #e6e9f4 !important;
+    --app-color-text-accent: #f5bd62 !important;
+    --app-color-icon-primary: #e6e9f4 !important;
+    --app-color-icon-secondary: rgba(230, 233, 244, .78) !important;
+    --app-color-icon-tertiary: rgba(230, 233, 244, .6) !important;
+    --app-color-border-heavy: rgba(230, 233, 244, .18) !important;
+    --app-color-border-light: rgba(230, 233, 244, .08) !important;
+    --app-color-border-application-menu-separator: rgba(230, 233, 244, .16) !important;
+    --app-color-background-tip-badge: rgba(245, 189, 98, .16) !important;
+    --app-color-text-tip-badge: #f5bd62 !important;
+    --app-color-background-status-error: rgba(224, 46, 42, .2) !important;
+    --app-color-background-status-warning: rgba(226, 85, 7, .2) !important;
+    --app-color-simple-scrim: rgba(0, 0, 0, .5) !important;
+    --color-background-primary-soft-alpha: rgba(15, 21, 39, .96) !important;
+  }
+}

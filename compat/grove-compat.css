@@ -1,0 +1,297 @@
+/* Compatibility for codex-shell-grove only; fonts remain native. */
+@layer dreamskin-accessibility {
+  /* Native syntax highlighting italicizes comments, including Chinese glyphs.
+     Preserve native syntax colors and change only comment typography. */
+  html[data-dream-skin="active"] [data-markdown-copy="code-block"] :is(.hljs-comment, .token.comment) {
+    font-style: normal !important;
+  }
+  html[data-dream-skin="active"] {
+    --codex-base-accent: #2f5a43 !important;
+    --app-color-icon-accent: #2f5a43 !important;
+    --app-color-accent-blue: #2f5a43 !important;
+    --app-color-background-accent: #2f5a43 !important;
+    --app-color-border-focus: #2f5a43 !important;
+    --color-ring-primary-ghost: #2f5a43 !important;
+    --color-ring-primary-soft: #2f5a43 !important;
+    --color-background-primary-solid: #2f5a43 !important;
+    --color-text-primary-solid: #fff9ee !important;
+    --color-text-composer-primary: #1f2b24 !important;
+    --color-background-composer-primary: #2f5a43 !important;
+    --color-token-main-surface-primary: #eef0e6 !important;
+    --app-color-background-surface: #faf8f0 !important;
+    --app-color-background-surface-under: #f5f2e8 !important;
+    --color-background-primary-soft-alpha: #faf8f0 !important;
+    --color-token-bg-primary: #f5f2e8 !important;
+    --color-token-input-border: rgb(31 43 36 / .18) !important;
+    --color-token-border-default: rgb(31 43 36 / .12) !important;
+    --color-border-primary-outline: rgb(31 43 36 / .18) !important;
+    --color-border-secondary-outline: rgb(31 43 36 / .18) !important;
+    --color-border-strong: rgb(31 43 36 / .22) !important;
+    --app-color-border: rgb(31 43 36 / .12) !important;
+    --app-color-text-foreground-primary: #1f2b24 !important;
+    --app-color-text-foreground-secondary: #5c695f !important;
+    --app-color-text-foreground-tertiary: #5c695f !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="message"],
+  html[data-dream-skin="active"] .thread-scroll-container [data-response-annotation-conversation][data-response-annotation-target] {
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+  }
+  html[data-dream-skin="active"] .thread-scroll-container [data-local-conversation-item-target-ids] {
+    border-color: rgb(31 43 36 / .12) !important;
+    background: rgba(250, 248, 240, .92) !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="composer"] {
+    border: 1px solid rgb(31 43 36 / .18) !important;
+    border-radius: 18px !important;
+    box-shadow: 0 2px 10px rgb(31 43 36 / .025) !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="composer"]
+    :is(button[type="submit"], button[class~="bg-primary-solid"], button[aria-label*="发送"], button[aria-label="停止"], button[aria-label*="语音"], button[aria-label*="对话"], button[aria-label*="send" i], button[aria-label*="stop" i], button[aria-label*="voice" i]) {
+    background: #2f5a43 !important;
+    color: #fff9ee !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] [data-ds-part="composer"]
+    :is(button[type="submit"], button[class~="bg-primary-solid"], button[aria-label*="发送"], button[aria-label="停止"], button[aria-label*="语音"], button[aria-label*="对话"], button[aria-label*="send" i], button[aria-label*="stop" i], button[aria-label*="voice" i]) * {
+    color: #fff9ee !important;
+  }
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"]::before {
+    display: none !important;
+    content: none !important;
+  }
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"] button {
+    font: inherit !important;
+    padding: 0 3px !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"] button::before {
+    content: none !important;
+  }
+  html[data-dream-skin="active"] [class~="group/settings"] {
+    background: transparent !important;
+    --color-surface: #faf8f0;
+  }
+  /* Paint the page, not the narrow form group. Keep the wallpaper faint across
+     the entire settings surface so its sun cannot be cut by a form rectangle. */
+  html[data-dream-skin="active"]:has([class~="group/settings"]) body {
+    background-color: #eef0e6 !important;
+    background-image: none !important;
+  }
+  html[data-dream-skin="active"] main:is(.main-surface, [data-app-shell-main-surface], [class*="_MainContentSurface_"]):has([class~="group/settings"]) {
+    background-color: #eef0e6 !important;
+  }
+  html[data-dream-skin="active"] main:is(.main-surface, [data-app-shell-main-surface], [class*="_MainContentSurface_"]):has([class~="group/settings"])::before {
+    opacity: .08 !important;
+  }
+}
+
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"]::after {
+    font-size: 18px !important;
+    letter-spacing: 0 !important;
+    color: #34463b !important;
+    text-shadow: 0 0 12px rgba(250, 248, 236, .95) !important;
+  }
+}
+
+/* The scenic home needs no opaque empty toolbar strip. Keep its controls. */
+@layer dreamskin-accessibility {
+  /* Use the native header selector too: routes can lose their part marker. */
+  html[data-dream-skin="active"] header:is(.app-header-tint, [data-app-shell-header-edge-scroll], [class*="_Header_"]) {
+    background: rgba(238, 240, 230, .62) !important;
+    border-bottom: 1px solid rgba(31, 43, 36, .06) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"][data-dream-local-route="home"]
+    header:is(.app-header-tint, [data-app-shell-header-edge-scroll], [class*="_Header_"]) {
+    background: transparent !important;
+    border-bottom: 0 !important;
+    border-bottom-color: transparent !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"][data-dream-local-route="home"]
+    :is(.app-shell-main-content-top-fade, [data-app-shell-main-content-top-fade]:not(:has(*)), [class*="_MainContentTopFade_"]) {
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+}
+
+@layer dreamskin-accessibility {
+  /* Skills use the named SkillsGrid container and compact/default gap,
+     while public plugins use a plain container with catalog spacing. */
+  html[data-dream-skin="active"] [class~="@container/skills-grid"] .grid > .border-none {
+    background: rgba(250, 248, 240, .68) !important;
+    border: 1px solid rgba(31, 43, 36, .07) !important;
+    border-radius: 12px !important;
+    backdrop-filter: blur(20px) !important;
+    box-shadow: none !important;
+    color: #1f2b24 !important;
+  }
+  html[data-dream-skin="active"] [class~="@container/skills-grid"] .text-codex-description,
+  html[data-dream-skin="active"] [class~="@container/skills-grid"] .text-secondary {
+    color: #34463b !important;
+  }
+  html[data-dream-skin="active"] [class~="@container"] > .grid.gap-x-6.gap-y-2 > .group {
+    background: rgba(250, 248, 240, .68) !important;
+    border: 1px solid rgba(31, 43, 36, .07) !important;
+    border-radius: 12px !important;
+    backdrop-filter: blur(20px) !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] [class~="@container"] > .grid.gap-x-6.gap-y-2 > .group .text-secondary,
+  html[data-dream-skin="active"] [class~="@container"] > .grid.gap-x-6.gap-y-2 > .group .text-codex-description {
+    color: #34463b !important;
+  }
+  /* Scheduled landing recommendations keep their native geometry. */
+  html[data-dream-skin="active"] [data-automation-card] > button.border-dashed {
+    background: rgba(250, 248, 240, .68) !important;
+    border: 1px solid rgba(31, 43, 36, .07) !important;
+    border-radius: 16px !important;
+    min-height: 96px !important;
+    padding: 16px !important;
+    backdrop-filter: blur(20px) !important;
+  }
+  html[data-dream-skin="active"] [data-automation-card] > button.border-dashed .text-tertiary {
+    color: #34463b !important;
+  }
+  /* No strip at the page top; frosted shielding only after native scrolling.
+     The subtitle below the header remains on the same wallpaper at the top. */
+  html[data-dream-skin="active"] [data-sticky][data-scroll-collapse]::before {
+    background: transparent !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"] [data-sticky][data-scroll-collapse][data-scrolled="true"]::before {
+    background: rgba(238, 240, 230, .84) !important;
+    backdrop-filter: blur(24px) !important;
+  }
+  /* Windows application-menu layouts reserve a narrow native titlebar above
+     directory pages. Keep the drag geometry, but remove its second paint layer.
+     The thread-edge-scroll header still needs its normal thread surface. */
+  html[data-dream-skin="active"] header[data-app-shell-titlebar][data-app-shell-application-menu-bar="true"]:not([data-app-shell-header-layout="thread-edge-scroll"]),
+  html[data-dream-skin="active"] header[data-app-shell-titlebar][data-app-shell-application-menu-bar="true"]:not([data-app-shell-header-layout="thread-edge-scroll"]) [data-app-shell-main-titlebar] {
+    background: transparent !important;
+    border-bottom: 0 !important;
+    box-shadow: none !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"] header[data-app-shell-titlebar][data-app-shell-application-menu-bar="true"]:not([data-app-shell-header-layout="thread-edge-scroll"]) [data-app-shell-main-titlebar]::after {
+    background: transparent !important;
+    border: 0 !important;
+  }
+  /* File cards only: do not change image thumbnails or the image gallery. */
+  html[data-dream-skin="active"] .group.break-inside-avoid > .bg-surface-elevated:has(> :is(a, button).aspect-4\/5) {
+    background: rgba(250, 248, 240, .68) !important;
+    border-color: rgba(31, 43, 36, .07) !important;
+    backdrop-filter: blur(20px) !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] .group.break-inside-avoid > .bg-surface-elevated:has(> :is(a, button).aspect-4\/5) .text-secondary {
+    color: #34463b !important;
+  }
+  /* Paint the expanded navigation, not both overlapping layers. Higher alpha
+     and blur prevent the page text from showing through a peeking sidebar. */
+  html[data-dream-skin="active"] aside.app-shell-left-panel[data-slate-sidebar-peeking="true"],
+  html[data-dream-skin="active"] [data-app-shell-docking-peek="true"] aside.app-shell-left-panel {
+    background: transparent !important;
+    backdrop-filter: none !important;
+  }
+  html[data-dream-skin="active"] aside.app-shell-left-panel[data-slate-sidebar-peeking="true"] .sidebar-navigation,
+  html[data-dream-skin="active"] [data-app-shell-docking-peek="true"] aside.app-shell-left-panel .sidebar-navigation {
+    background: rgba(238, 240, 230, .84) !important;
+    backdrop-filter: blur(24px) !important;
+  }
+}
+
+/* KEKE 2026-10-13: frosted header between both layers, readable sidebar and titles, white voice icon. */
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] {
+    --app-color-text-foreground-secondary: #3a4a40 !important;
+    --app-color-text-foreground-tertiary: #4a5a50 !important;
+  }
+  html[data-dream-skin="active"] aside.app-shell-left-panel:not([data-slate-sidebar-peeking="true"]) {
+    background: rgba(245, 243, 233, .72) !important;
+    backdrop-filter: blur(20px) !important;
+    -webkit-backdrop-filter: blur(20px) !important;
+  }
+  html[data-dream-skin="active"] aside.app-shell-left-panel :is(a, button, span, div, p) {
+    color: #1f2b24;
+  }
+  html[data-dream-skin="active"] main :is(h1, h2, h3, [role="tab"], [role="tablist"] button),
+  html[data-dream-skin="active"] main [data-sticky] :is(p, span, div, button) {
+    color: #1a241e !important;
+    text-shadow: 0 0 6px rgba(250, 248, 240, .95), 0 0 14px rgba(250, 248, 240, .85) !important;
+  }
+  html[data-dream-skin="active"] main [data-sticky] :is(button[class*="bg-primary"], button[class*="bg-token-"], [class*="bg-primary-solid"]),
+  html[data-dream-skin="active"] main [data-sticky] :is(button[class*="bg-primary"], button[class*="bg-token-"], [class*="bg-primary-solid"]) * {
+    color: #fff9ee !important;
+    text-shadow: none !important;
+  }
+  html[data-dream-skin="active"] :is([data-ds-part="composer"], .composer-surface-chrome, [class*="_ComposerLayoutRoot_"], [data-composer-surface-variant]) :is(button[type="submit"], button[class~="bg-primary-solid"], button[aria-label*="语音"], button[aria-label*="語音"], button[aria-label*="对话"], button[aria-label*="對話"], button[aria-label*="voice" i], button[aria-label*="傳送"], button[aria-label*="发送"], button[aria-label*="send" i]) {
+    background: #2f5a43 !important;
+    color: #ffffff !important;
+  }
+  html[data-dream-skin="active"] :is([data-ds-part="composer"], .composer-surface-chrome, [class*="_ComposerLayoutRoot_"], [data-composer-surface-variant]) :is(button[type="submit"], button[class~="bg-primary-solid"], button[aria-label*="语音"], button[aria-label*="語音"], button[aria-label*="对话"], button[aria-label*="對話"], button[aria-label*="voice" i], button[aria-label*="傳送"], button[aria-label*="发送"], button[aria-label*="send" i]) :is(svg, img, [class*="icon" i]) {
+    filter: brightness(0) invert(1) !important;
+    opacity: 1 !important;
+  }
+}
+/* KEKE 2026-10-13 v3: soft frosted pad behind page titles, subtitles and tabs. */
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] main :is(h1, h2, h3, [role="tablist"]),
+  html[data-dream-skin="active"] main [data-sticky] p {
+    width: fit-content !important;
+    background: rgba(248, 246, 238, .62) !important;
+    backdrop-filter: blur(12px) !important;
+    -webkit-backdrop-filter: blur(12px) !important;
+    border-radius: 10px !important;
+    padding: 2px 10px !important;
+    margin-left: -10px !important;
+    box-shadow: 0 0 18px 6px rgba(248, 246, 238, .35) !important;
+    text-shadow: none !important;
+  }
+  html[data-dream-skin="active"] main :is(h1, h2, h3, [role="tablist"]) *,
+  html[data-dream-skin="active"] main [data-sticky] p * {
+    text-shadow: none !important;
+  }
+}
+/* KEKE 2026-10-14 v7: v3 pads, roomier, no negative offset (no clipped corners). */
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] main :is(h1, h2, h3),
+  html[data-dream-skin="active"] main [data-sticky] p {
+    padding: 4px 14px !important;
+    margin-left: 0 !important;
+  }
+  html[data-dream-skin="active"] main [role="tablist"] { margin-left: 0 !important; }
+}
+/* KEKE 2026-10-14 v8: roomier pads, kept fully inside clipping parents. */
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] main :is(h1, h2, h3):not([data-keke-none]) {
+    padding: 6px 20px !important;
+    margin-left: 8px !important;
+    border-radius: 14px !important;
+    box-shadow: 0 0 10px 2px rgba(248, 246, 238, .30) !important;
+  }
+  html[data-dream-skin="active"] main [data-sticky] p {
+    padding: 4px 16px !important;
+    margin-left: 8px !important;
+    box-shadow: none !important;
+  }
+  html[data-dream-skin="active"] main [role="tablist"] {
+    padding: 4px 8px !important;
+    margin-left: 8px !important;
+    box-shadow: none !important;
+  }
+}

@@ -1,0 +1,8 @@
+/* Appended after paper-compat.css only for codex-shell-paper-en.
+   Georgia does not need the negative spacing used for Chinese KaiTi. */
+@layer dreamskin-accessibility {
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"],
+  html[data-dream-skin="active"] [role="main"]:has([data-testid="home-icon"]) [data-feature="game-source"]::after {
+    letter-spacing: 0 !important;
+  }
+}

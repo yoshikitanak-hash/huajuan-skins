@@ -29,7 +29,11 @@
 
 ## 平台
 
-主题运行在 [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin)（MIT）上，它也是本项目的灵感来源。本仓库没有包含或修改它的代码。
+主题运行在 [Codex Dream Skin](https://github.com/Fei-Away/Codex-Dream-Skin)（MIT）上，它也是本项目的灵感来源。主题包本身没有包含或修改它的代码。v1.1 起提供的可选兼容层（`compat/`）会在用户本机修补 Dream Skin 的注入脚本，可随时还原。
+
+## 贡献者 · Contributors
+
+- **Grok Bot**：v1.1 兼容层打包与安装脚本、星笺/天体英文版、v1.1 发布整理。 / v1.1 compat layer packaging and installer, Star Folio and Celestial English variants, v1.1 release.
 
 ---
 

@@ -29,7 +29,7 @@ PROVENANCE = {
     "grove": AI_PAINTED,
     "mistlake": AI_PAINTED + "Mirrored, upscaled and mist-graded on the left by Claude Code. ",
 }
-for _base in ("paper", "mistlake", "night", "grove"):
+for _base in ("paper", "mistlake", "night", "grove", "folio", "celestial"):
     PROVENANCE[f"{_base}-en"] = PROVENANCE[_base]
 
 LICENSE_TXT = """Huajuan (画卷) theme package
