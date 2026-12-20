@@ -38,3 +38,5 @@
 ---
 
 **English summary.** Paper & Ink and Night are procedurally generated vector scenes by Claude Code. Folio, Celestial, Grove and Mist Lake Letter are AI-generated paintings made by Codex with OpenAI image generation; their prompts are in `themes/<theme>/prompt.txt`. For Folio and Celestial, Codex also extended the left-hand decorations to the window edge (`prompt-extend.txt`). The project's initiator chose each direction from reference material, which was used only for mood and was not copied or included. Claude Code designed and built all six themes, including the recomposition steps listed above.
+
+Season One · Huajuan contributors. Original procedural landscapes drawn by season-one/landscapes.py with AI-assisted code. No third-party illustrations are bundled.

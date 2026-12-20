@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "huajuan-s1-fortress",
+  "name": "要塞都市",
+  "tagline": "远处的电塔亮了",
+  "projectPrefix": "选择项目 · ",
+  "projectLabel": "选择项目",
+  "image": "background.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.83,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#10191D",
+    "panel": "#1A292F",
+    "panelAlt": "#0B1216",
+    "accent": "#FF7947",
+    "accentAlt": "#FF7947",
+    "secondary": "#8BD6E6",
+    "highlight": "#8BD6E6",
+    "text": "#F3F1E8",
+    "muted": "#A7BBC0",
+    "line": "rgba(243, 241, 232, 0.16)"
+  }
+}

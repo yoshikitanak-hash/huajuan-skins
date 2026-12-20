@@ -173,3 +173,7 @@ Chinese editions: Mist Lake Letter, Night, Grove, Paper & Ink, plus Folio and Ce
 See [CREDITS.md](CREDITS.md) for provenance.
 
 **License**: code is [MIT](LICENSE); artwork is [CC BY 4.0](LICENSE-ART.md).
+
+## 第一季 · Season One
+
+[五套新主题和自带壁纸打包工具](season-one/README.md) · [Five new themes and a personal wallpaper builder](season-one/README.md)

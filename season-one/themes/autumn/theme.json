@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "huajuan-s1-autumn",
+  "name": "秋水",
+  "tagline": "一片枫叶落进了倒影",
+  "projectPrefix": "选择项目 · ",
+  "projectLabel": "选择项目",
+  "image": "background.png",
+  "appearance": "light",
+  "art": {
+    "focusX": 0.73,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#F3EFF9",
+    "panel": "#FBF9FF",
+    "panelAlt": "#E6E1F2",
+    "accent": "#A53328",
+    "accentAlt": "#A53328",
+    "secondary": "#385798",
+    "highlight": "#385798",
+    "text": "#1F324C",
+    "muted": "#5A627C",
+    "line": "rgba(31, 50, 76, 0.16)"
+  }
+}

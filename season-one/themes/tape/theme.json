@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "huajuan-s1-tape",
+  "name": "长夏",
+  "tagline": "磁带翻到另一面，夏天还没结束",
+  "projectPrefix": "选择项目 · ",
+  "projectLabel": "选择项目",
+  "image": "background.png",
+  "appearance": "dark",
+  "art": {
+    "focusX": 0.75,
+    "focusY": 0.42,
+    "safeArea": "left",
+    "taskMode": "ambient"
+  },
+  "colors": {
+    "background": "#22261D",
+    "panel": "#303528",
+    "panelAlt": "#191C15",
+    "accent": "#E9ED7B",
+    "accentAlt": "#E9ED7B",
+    "secondary": "#B2D7AC",
+    "highlight": "#B2D7AC",
+    "text": "#F6F2D9",
+    "muted": "#BFBEA4",
+    "line": "rgba(246, 242, 217, 0.16)"
+  }
+}
